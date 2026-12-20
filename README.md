@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm SharpWasabi21
 
-<!--
-**SharpWasabi21/SharpWasabi21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer. Building cool things on the internet.
 
-Here are some ideas to get you started:
+Hello world! Optimizing for simplicity | TypeScript & Node.js | street photography & notebooks 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** Lua, OCaml, TypeScript, Java & Kotlin, TypeScript & Next.js
+
+**Who am I:** Cloud engineer · Julia.
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
